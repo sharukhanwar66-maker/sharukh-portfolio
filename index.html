@@ -86,7 +86,9 @@ function runCode(){const input=document.getElementById('codeInput'),frame=docume
 const spaceFacts=['A light-year measures distance: how far light travels in one year.','The Sun contains more than 99 percent of the total mass of our solar system.','Neutron stars are incredibly dense remnants of massive stars.','A galaxy is a huge system of stars, gas, dust and dark matter held together by gravity.','The Milky Way is the galaxy that contains our solar system.','Some planets outside our solar system are called exoplanets.'];let spaceIndex=0;function nextSpaceFact(){spaceIndex=(spaceIndex+1)%spaceFacts.length;document.getElementById('spaceFact').textContent=spaceFacts[spaceIndex]}
 const quiz=[{q:'Which planet is known as the Red Planet?',a:['Venus','Mars','Jupiter'],c:'Mars',why:'Mars looks reddish because iron minerals in its soil have oxidised.'},{q:'Which star is closest to Earth?',a:['Sirius','The Sun','Polaris'],c:'The Sun',why:'The Sun is the star at the centre of our solar system.'},{q:'Which gas do plants absorb from the air?',a:['Oxygen','Carbon dioxide','Helium'],c:'Carbon dioxide',why:'Plants use carbon dioxide during photosynthesis.'},{q:'What is the largest planet in our solar system?',a:['Earth','Saturn','Jupiter'],c:'Jupiter',why:'Jupiter is the largest planet in our solar system.'}];let quizIndex=0;function newQuiz(){quizIndex=Math.floor(Math.random()*quiz.length);const q=quiz[quizIndex];document.getElementById('quizQuestion').textContent=q.q;const el=document.getElementById('quizOptions');el.innerHTML='';q.a.forEach(a=>{const b=document.createElement('button');b.textContent=a;b.onclick=()=>{document.getElementById('quizResult').textContent=(a===q.c?'Correct! ':'Not quite. The answer is '+q.c+'. ')+q.why};el.appendChild(b)});document.getElementById('quizResult').textContent='Choose your answer.'}
 </script>
-alert("SHARUKH JavaScript is working!");
+document.querySelector('.tool button').addEventListener('click', function() {
+  alert('SHARUKH TOOL BUTTON IS WORKING!');
+});
 </script>
 </body>
 </html>
