@@ -1,0 +1,37 @@
+SHARUKH UNIVERSE OBSERVATORY — ADD TO EXISTING PORTFOLIO
+
+A) Add the new file
+1. In your GitHub repository, tap Add file → Create new file.
+2. Name it exactly: universe.html
+3. Paste the complete contents of universe.html from the supplied file.
+4. Commit the new file to the main branch.
+
+B) Connect it inside the existing homepage modal
+1. Open index.html → Edit.
+2. Find this exact text in the Universe Explorer card:
+   onclick="openTool('universe')"
+3. Change ONLY that text to:
+   onclick="openObservatory()"
+   (This makes the existing Universe Explorer card open the new observatory inside the existing modal.)
+
+4. In index.html, find the final </script> tag near the bottom.
+5. Paste this function immediately BEFORE that </script> tag:
+
+function openObservatory(){
+  modal.classList.add('open');
+  document.body.style.overflow='hidden';
+  title.textContent='SHARUKH Universe Observatory';
+  content.innerHTML='<iframe src="universe.html" title="SHARUKH Universe Observatory" style="display:block;width:100%;height:78vh;min-height:520px;border:0;border-radius:12px;background:#05070d"></iframe>';
+}
+
+6. Commit changes.
+
+C) Test
+Open your live portfolio, refresh it, then tap Universe Explorer → Discover.
+It should open the observatory inside your existing tool popup.
+
+IMPORTANT
+- Do not replace your whole index.html for this update.
+- The other tools and homepage sections stay as they are.
+- The observatory is a lightweight interactive educational visualization. It is not live telescope data and its solar-system distances are simplified.
+- If the iframe is too tall on your phone, the popup can scroll.
