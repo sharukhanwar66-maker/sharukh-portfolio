@@ -1,5 +1,14 @@
 # sharukh-portfolio
 Sharukh futurestic personal protofoli
+
+## JARVIS AI Android application
+
+The complete Android source, voice assistant, local phone commands, secure AI backend integration,
+settings, and APK build workflow are included in this repository.
+
+- Android setup and backend security guide: [ANDROID_README.md](ANDROID_README.md)
+- Debug APK workflow: [.github/workflows/android-build.yml](.github/workflows/android-build.yml)
+- Android source: [app/src/main](app/src/main)
 <!DOCTYPE html>
 <html lang="en">
 <head>
